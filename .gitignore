@@ -1,0 +1,17 @@
+.DS_Store
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+models/
+checkpoints/
+weights/
+datasets/
+artifacts/
+outputs/
